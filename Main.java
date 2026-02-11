@@ -1,30 +1,17 @@
 public class Main{
     public static void main(String[] args){
 
-        Musica vivo = Musica (nombre:vivo);
-        vivo.artista= "vicoc";
-        vivo.año= "2001";
-        vivo.album="vivo";
+        Musica vivo = new Musica ("vivo","vicoc","2001","vivo");
+        vivo.mostrarInfo(); 
+        Musica El_pela_vacas = new Musica ("La muerte del pela vacas","Chalino Sanchez","1982","El pela vacas");
+        El_pela_vacas.mostrarInfo();
+        Musica Soy_asi = new Musica ("Soy así","Valentin Elisalde","1982","Soy así");
+        El_pela_vacas.mostrarInfo();
+        Musica Muerte = new Musica ("Mundo","Canservero","2012","Muerte");
+        Muerte.mostrarInfo();
+        Musica jose = new Musica ("4020","Jose Jose","1992","4020");
+        jose.mostrarInfo();
+        
 
-
-        Musica 4020 = Musica (nombre:4020);
-        vivo.artista= "Jose Jose";
-        vivo.año= "1992";
-        vivo.album="4020";
-
-        Musica Elpelavacas = Musica (nombre:La_muerte_del_pela_vacas);
-        vivo.artista= "Chalino Sanchez";
-        vivo.año= "1982";
-        vivo.album="La Muerta del pela vacas";
-
-        Musica  soyasi = Musica (nombre:soyasi);
-        vivo.artista= "Valentin Elizalde";
-        vivo.año= "2005";
-        vivo.album="Soy asi";
-
-        Musica Muerte = Musica (nombre:Mundo);
-        vivo.artista= "Canserbero";
-        vivo.año= "2012";
-        vivo.album="Muerte";
     }
 }
